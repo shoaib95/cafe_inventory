@@ -14,11 +14,11 @@ Compile and run:
 
 | My prediction | Actual output |
 |---|---|
-| `7 5.0 130` | `7 5.0 -126` |
+| `7 5.0 126` | `7 5.0 -126` |
 | `Two` | `Two` |
-| | `Three` |
+| `Three`| `Three` |
 
-I predicted the 7 and 5.0 correctly, because `(int) 7.9` cuts off the decimal part and the int 5 widens automatically to the double 5.0. The -126 surprised me: a byte can only hold -128 to 127, so 130 does not fit and wraps around to 130 - 256 = -126. The extra `Three` also surprised me: `case 2` has no `break`, so execution falls through into `case 3`.
+
 
 ## 2. What is the difference between the static variable totalProducts and the instance variable name?
 
